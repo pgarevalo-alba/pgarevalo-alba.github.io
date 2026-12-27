@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta id="meta-theme-color" name="theme-color" content="#2563eb" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Alba" />
+  <meta name="description" content="Alba · Espacio personal de herramientas de estudio, práctica escolar y proyectos web en alba.pgarevalo.com." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Alba · Estudio y Proyectos" />
+  <meta property="og:description" content="Herramientas de estudio, práctica escolar y proyectos web gratuitos accesibles desde cualquier dispositivo." />
+  <meta property="og:url" content="https://alba.pgarevalo.com/" />
+  <meta property="og:image" content="https://alba.pgarevalo.com/assets/social-preview.png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Alba · Estudio y Proyectos" />
+  <meta name="twitter:description" content="Herramientas de estudio, práctica escolar y proyectos web gratuitos accesibles desde cualquier dispositivo." />
+  <meta name="twitter:image" content="https://alba.pgarevalo.com/assets/social-preview.png" />
+  <title>Alba · Estudio y Proyectos</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/icon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('pgarevalo_alba_theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          var meta = document.getElementById('meta-theme-color');
+          if (meta) meta.setAttribute('content', '#0b1120');
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <main class="container">
+    <div class="top-bar">
+      <a class="domain-pill" href="https://alba.pgarevalo.com/" aria-label="alba.pgarevalo.com">
+        <span class="domain-dot" aria-hidden="true"></span>
+        <span>alba.pgarevalo.com</span>
+      </a>
+
+      <div class="top-controls">
+        <button
+          id="btn-theme"
+          type="button"
+          class="theme-btn"
+          aria-label="Cambiar entre modo claro y modo oscuro"
+          title="Cambiar tema"
+        >
+          <svg id="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg id="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/>
+            <path d="M12 20v2"/>
+            <path d="m4.93 4.93 1.41 1.41"/>
+            <path d="m17.66 17.66 1.41 1.41"/>
+            <path d="M2 12h2"/>
+            <path d="M20 12h2"/>
+            <path d="m6.34 17.66-1.41 1.41"/>
+            <path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <div class="lang-switcher" role="group" aria-label="Idioma / Language">
+          <button id="btn-lang-es" type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+          <button id="btn-lang-en" type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <header class="hero">
+      <img
+        class="org-avatar"
+        src="assets/icon.png"
+        alt="Icono de Alba · Estudio y Proyectos"
+        width="104"
+        height="104"
+      />
+      <div class="hero-copy">
+        <div id="hero-eyebrow" class="eyebrow">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+          </svg>
+          <span id="hero-eyebrow-text">Estudio y Proyectos</span>
+        </div>
+        <h1 id="hero-title">Alba · Estudio y Proyectos</h1>
+        <p id="hero-subtitle" class="subtitle">
+          Espacio personal con herramientas de estudio, práctica escolar y proyectos web listos para usar desde ordenador, móvil o tablet.
+        </p>
+      </div>
+    </header>
+
+    <section class="section-header" aria-label="Catálogo de proyectos">
+      <h2 class="section-title">
+        <svg class="section-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+          <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+          <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+          <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        </svg>
+        <span id="catalog-heading">Proyectos disponibles</span>
+      </h2>
+      <span id="projects-count" class="count-pill">1 proyecto</span>
+    </section>
+
+    <section id="projects-grid" class="projects-grid single-card">
+      <article class="project-card featured" data-repo="exam-work">
+        <a id="ew-media-link" class="card-media" href="/exam-work/" aria-label="Abrir EXAM-WORK">
+          <img
+            src="assets/exam-work-preview.png"
+            alt="EXAM-WORK — Práctica de exámenes de 1º a 4º ESO (Comunidad de Madrid)"
+            width="1280"
+            height="640"
+            loading="eager"
+          />
+        </a>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>EXAM-WORK</h3>
+            <span id="ew-badge" class="badge badge-featured">Destacado</span>
+          </div>
+          <p id="ew-desc" class="card-desc">
+            Plataforma 100% offline para practicar exámenes de 1º a 4º de la ESO según el currículo oficial de la Comunidad de Madrid, con 2.700 preguntas tipo test y respuesta corta, explicaciones detalladas e historial local.
+          </p>
+          <div class="tags">
+            <span id="ew-tag-grades" class="tag">1º – 4º ESO · Madrid</span>
+            <span id="ew-tag-questions" class="tag">2.700 preguntas</span>
+            <span id="ew-tag-offline" class="tag tag-success">100% Offline PWA</span>
+          </div>
+          <div class="card-actions">
+            <a id="ew-open-btn" class="btn btn-primary" href="/exam-work/">Abrir aplicación →</a>
+            <a
+              class="btn btn-ghost"
+              href="https://github.com/pgarevalo-alba/exam-work"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub ↗
+            </a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <span><span id="footer-hosted">Alojado en</span> <a href="https://github.com/pgarevalo-alba" target="_blank" rel="noopener noreferrer">github.com/pgarevalo-alba</a></span>
+      <span class="footer-sep" aria-hidden="true">·</span>
+      <span>alba.pgarevalo.com</span>
+    </footer>
+  </main>
+
+  <script>
+    (function initHub() {
+      const ORG = 'pgarevalo-alba';
+      const EXCLUDED_REPOS = new Set([ORG + '.github.io', '.github']);
+      const LANG_KEY = 'pgarevalo_alba_lang';
+      const THEME_KEY = 'pgarevalo_alba_theme';
+      const CACHE_KEY = 'pgarevalo_alba_repos_v1';
+      const CACHE_TTL_MS = 10 * 60 * 1000;
+
+      const STRINGS = {
+        es: {
+          docTitle: 'Alba · Estudio y Proyectos',
+          eyebrow: 'Estudio y Proyectos',
+          heroTitle: 'Alba · Estudio y Proyectos',
+          subtitle: 'Espacio personal con herramientas de estudio, práctica escolar y proyectos web listos para usar desde ordenador, móvil o tablet.',
+          catalogHeading: 'Proyectos disponibles',
+          countOne: '1 proyecto',
+          countMany: (n) => n + ' proyectos',
+          featuredBadge: 'Destacado',
+          ewAria: 'Abrir EXAM-WORK',
+          ewDesc: 'Plataforma 100% offline para practicar exámenes de 1º a 4º de la ESO según el currículo oficial de la Comunidad de Madrid, con 2.700 preguntas tipo test y respuesta corta, explicaciones detalladas e historial local.',
+          ewTagGrades: '1º – 4º ESO · Madrid',
+          ewTagQuestions: '2.700 preguntas',
+          ewTagOffline: '100% Offline PWA',
+          openApp: 'Abrir aplicación →',
+          openAria: (name) => 'Abrir ' + name,
+          fallbackDesc: 'Proyecto web de pgarevalo-alba.',
+          footerHosted: 'Alojado en',
+          themeToDark: 'Cambiar a modo oscuro',
+          themeToLight: 'Cambiar a modo claro'
+        },
+        en: {
+          docTitle: 'Alba · Study & Projects',
+          eyebrow: 'Study & Projects',
+          heroTitle: 'Alba · Study & Projects',
+          subtitle: 'Personal hub featuring study tools, school exam practice, and web projects ready to use on desktop, mobile, or tablet.',
+          catalogHeading: 'Available Projects',
+          countOne: '1 project',
+          countMany: (n) => n + ' projects',
+          featuredBadge: 'Featured',
+          ewAria: 'Open EXAM-WORK',
+          ewDesc: '100% offline web app to practice Spanish ESO exams (Grades 7–10, Madrid official curriculum) with 2,700 multiple-choice and short-answer questions, detailed explanations, and local progress history.',
+          ewTagGrades: 'Grades 7–10 (ESO)',
+          ewTagQuestions: '2,700 questions',
+          ewTagOffline: '100% Offline PWA',
+          openApp: 'Open app →',
+          openAria: (name) => 'Open ' + name,
+          fallbackDesc: 'Web project by pgarevalo-alba.',
+          footerHosted: 'Hosted on',
+          themeToDark: 'Switch to dark mode',
+          themeToLight: 'Switch to light mode'
+        }
+      };
+
+      function detectLang() {
+        try {
+          const param = new URLSearchParams(window.location.search).get('lang');
+          if (param === 'es' || param === 'en') {
+            localStorage.setItem(LANG_KEY, param);
+            return param;
+          }
+          const saved = localStorage.getItem(LANG_KEY);
+          if (saved === 'es' || saved === 'en') return saved;
+        } catch (_) {}
+        return 'es';
+      }
+
+      let currentLang = detectLang();
+      let currentTheme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+
+      const grid = document.getElementById('projects-grid');
+      const countEl = document.getElementById('projects-count');
+      const btnEs = document.getElementById('btn-lang-es');
+      const btnEn = document.getElementById('btn-lang-en');
+      const btnTheme = document.getElementById('btn-theme');
+      const iconMoon = document.getElementById('icon-moon');
+      const iconSun = document.getElementById('icon-sun');
+      const metaTheme = document.getElementById('meta-theme-color');
+
+      function updateLayoutAndCount() {
+        const s = STRINGS[currentLang];
+        const total = grid.querySelectorAll('.project-card').length;
+        countEl.textContent = total === 1 ? s.countOne : s.countMany(total);
+        grid.classList.toggle('single-card', total === 1);
+      }
+
+      function applyTheme(theme) {
+        currentTheme = theme === 'dark' ? 'dark' : 'light';
+        if (currentTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.removeAttribute('data-theme');
+        }
+        try { localStorage.setItem(THEME_KEY, currentTheme); } catch (_) {}
+
+        const isDark = currentTheme === 'dark';
+        iconMoon.toggleAttribute('hidden', isDark);
+        iconSun.toggleAttribute('hidden', !isDark);
+        if (metaTheme) {
+          metaTheme.setAttribute('content', isDark ? '#0b1120' : '#2563eb');
+        }
+
+        const s = STRINGS[currentLang];
+        const label = isDark ? s.themeToLight : s.themeToDark;
+        btnTheme.setAttribute('aria-label', label);
+        btnTheme.setAttribute('title', label);
+      }
+
+      function applyLanguage(lang) {
+        currentLang = lang === 'en' ? 'en' : 'es';
+        try { localStorage.setItem(LANG_KEY, currentLang); } catch (_) {}
+        document.documentElement.lang = currentLang;
+
+        const s = STRINGS[currentLang];
+        document.title = s.docTitle;
+        document.getElementById('hero-eyebrow-text').textContent = s.eyebrow;
+        document.getElementById('hero-title').textContent = s.heroTitle;
+        document.getElementById('hero-subtitle').textContent = s.subtitle;
+        document.getElementById('catalog-heading').textContent = s.catalogHeading;
+        document.getElementById('ew-media-link').setAttribute('aria-label', s.ewAria);
+        document.getElementById('ew-badge').textContent = s.featuredBadge;
+        document.getElementById('ew-desc').textContent = s.ewDesc;
+        document.getElementById('ew-tag-grades').textContent = s.ewTagGrades;
+        document.getElementById('ew-tag-questions').textContent = s.ewTagQuestions;
+        document.getElementById('ew-tag-offline').textContent = s.ewTagOffline;
+        document.getElementById('ew-open-btn').textContent = s.openApp;
+        document.getElementById('footer-hosted').textContent = s.footerHosted;
+
+        grid.querySelectorAll('.project-card[data-dynamic="true"]').forEach((card) => {
+          const openBtn = card.querySelector('.btn-primary');
+          const media = card.querySelector('.card-media');
+          const desc = card.querySelector('.card-desc');
+          const title = card.dataset.title || '';
+          if (openBtn) openBtn.textContent = s.openApp;
+          if (media) media.setAttribute('aria-label', s.openAria(title));
+          if (desc && card.dataset.hasDesc !== 'true') desc.textContent = s.fallbackDesc;
+        });
+
+        btnEs.classList.toggle('active', currentLang === 'es');
+        btnEn.classList.toggle('active', currentLang === 'en');
+        btnEs.setAttribute('aria-pressed', String(currentLang === 'es'));
+        btnEn.setAttribute('aria-pressed', String(currentLang === 'en'));
+
+        applyTheme(currentTheme);
+        updateLayoutAndCount();
+      }
+
+      btnEs.addEventListener('click', () => applyLanguage('es'));
+      btnEn.addEventListener('click', () => applyLanguage('en'));
+      btnTheme.addEventListener('click', () => applyTheme(currentTheme === 'dark' ? 'light' : 'dark'));
+
+      function formatTitle(name) {
+        return name
+          .replace(/[-_]+/g, ' ')
+          .replace(/\b\w/g, (ch) => ch.toUpperCase());
+      }
+
+      function appendRepoCard(repo) {
+        const slug = repo.name.toLowerCase();
+        if (EXCLUDED_REPOS.has(slug)) return;
+        if (!repo.has_pages || repo.archived || repo.disabled) return;
+        if (grid.querySelector('[data-repo="' + CSS.escape(slug) + '"]')) return;
+
+        const s = STRINGS[currentLang];
+        const title = formatTitle(repo.name);
+        const appUrl = '/' + encodeURIComponent(repo.name) + '/';
+        const card = document.createElement('article');
+        card.className = 'project-card';
+        card.dataset.repo = slug;
+        card.dataset.dynamic = 'true';
+        card.dataset.title = title;
+        card.dataset.hasDesc = repo.description ? 'true' : 'false';
+
+        const media = document.createElement('a');
+        media.className = 'card-media';
+        media.href = appUrl;
+        media.setAttribute('aria-label', s.openAria(title));
+
+        const img = document.createElement('img');
+        img.src = appUrl + 'assets/social-preview.png';
+        img.alt = title;
+        img.width = 1280;
+        img.height = 640;
+        img.loading = 'lazy';
+        img.addEventListener('error', () => {
+          media.classList.add('card-media-fallback');
+          media.innerHTML =
+            '<svg viewBox="0 0 24 24" width="52" height="52" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+            '<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>' +
+            '<path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>' +
+            '</svg>';
+        });
+        media.appendChild(img);
+
+        const body = document.createElement('div');
+        body.className = 'card-body';
+
+        const top = document.createElement('div');
+        top.className = 'card-top';
+        const h3 = document.createElement('h3');
+        h3.textContent = title;
+        top.appendChild(h3);
+
+        if (repo.language) {
+          const badge = document.createElement('span');
+          badge.className = 'badge badge-sky';
+          badge.textContent = repo.language;
+          top.appendChild(badge);
+        }
+
+        const desc = document.createElement('p');
+        desc.className = 'card-desc';
+        desc.textContent = repo.description || s.fallbackDesc;
+
+        const actions = document.createElement('div');
+        actions.className = 'card-actions';
+
+        const openBtn = document.createElement('a');
+        openBtn.className = 'btn btn-primary';
+        openBtn.href = appUrl;
+        openBtn.textContent = s.openApp;
+
+        const codeBtn = document.createElement('a');
+        codeBtn.className = 'btn btn-ghost';
+        codeBtn.href = repo.html_url;
+        codeBtn.target = '_blank';
+        codeBtn.rel = 'noopener noreferrer';
+        codeBtn.textContent = 'GitHub ↗';
+
+        actions.append(openBtn, codeBtn);
+        body.append(top, desc, actions);
+        card.append(media, body);
+        grid.appendChild(card);
+      }
+
+      function renderRepos(repos) {
+        if (!Array.isArray(repos)) return;
+        repos.forEach(appendRepoCard);
+        updateLayoutAndCount();
+      }
+
+      applyLanguage(currentLang);
+
+      try {
+        const cachedRaw = sessionStorage.getItem(CACHE_KEY);
+        if (cachedRaw) {
+          const cached = JSON.parse(cachedRaw);
+          if (cached && Date.now() - cached.ts < CACHE_TTL_MS) {
+            renderRepos(cached.data);
+            return;
+          }
+        }
+      } catch (_) {}
+
+      fetch('https://api.github.com/orgs/' + ORG + '/repos?sort=updated&per_page=100', {
+        headers: { Accept: 'application/vnd.github+json' }
+      })
+        .then((res) => (res.ok ? res.json() : null))
+        .then((repos) => {
+          if (!repos) return;
+          try {
+            sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), data: repos }));
+          } catch (_) {}
+          renderRepos(repos);
+        })
+        .catch(() => {});
+    })();
+  </script>
+</body>
+</html>
